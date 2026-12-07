@@ -2,7 +2,7 @@
 
 ## Overview
 
-In Prompt Hash Stellar, public links must remain safe, predictable, and resilient when prompt listings and marketplace records are renamed, archived, restored, or restricted.
+In contistell-Prompt-Hash-Stellar, public links must remain safe, predictable, and resilient when prompt listings and marketplace records are renamed, archived, restored, or restricted.
 
 This document defines the canonical permalink specification, 301 redirect behavior for renamed records, and security barriers that prevent private data leaks through old or active links.
 
@@ -34,7 +34,7 @@ This document defines the canonical permalink specification, 301 redirect behavi
 
 ## Private Data Leak Prevention Safeguards
 
-Historical URLs are an attractive target for attackers attempting to probe unmoderated caches or bypass state transitions. Prompt Hash Stellar enforces three defensive layers:
+Historical URLs are an attractive target for attackers attempting to probe unmoderated caches or bypass state transitions. contistell-Prompt-Hash-Stellar enforces three defensive layers:
 
 1. **Strict Sanitization Projection (`sanitizePromptRecord`)**:
    Public-facing permalink resolutions and index queries strictly omit sensitive internal attributes:

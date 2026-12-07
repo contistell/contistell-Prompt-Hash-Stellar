@@ -2,7 +2,7 @@
 
 ## Overview
 
-In Prompt Hash Stellar, critical domain mutations—such as ownership handoffs, payment/payout adjustments, access entitlement changes, and API permissions—must provide verifiable, immutable change histories. Relying solely on mutable database timestamps is insufficient for investigating user disputes, auditing financial transactions, or debugging complex integration regressions.
+In contistell-Prompt-Hash-Stellar, critical domain mutations—such as ownership handoffs, payment/payout adjustments, access entitlement changes, and API permissions—must provide verifiable, immutable change histories. Relying solely on mutable database timestamps is insufficient for investigating user disputes, auditing financial transactions, or debugging complex integration regressions.
 
 This document describes the tamper-evident change history architecture implemented in `server/src/models/ChangeHistoryEntry.ts` and `server/src/services/changeHistory.ts` (#830).
 

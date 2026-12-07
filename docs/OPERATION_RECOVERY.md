@@ -1,7 +1,7 @@
 # Operation Recovery Framework (Issue #831)
 
 ## Overview
-The Operation Recovery Framework provides deterministic checkpointing and safe recovery flows for multi-step marketplace operations in Prompt Hash Stellar (prompt purchases, mints, escrow releases, and payouts).
+The Operation Recovery Framework provides deterministic checkpointing and safe recovery flows for multi-step marketplace operations in contistell-Prompt-Hash-Stellar (prompt purchases, mints, escrow releases, and payouts).
 
 ## Multi-Step State Flow
 Each operation moves through deterministic states:

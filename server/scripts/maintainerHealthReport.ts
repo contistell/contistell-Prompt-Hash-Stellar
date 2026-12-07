@@ -23,7 +23,7 @@ async function run() {
     }
 
     console.log("==================================================================");
-    console.log(`  PROMPT HASH STELLAR - MAINTAINER OPERATIONAL HEALTH REPORT`);
+    console.log(`  contistell-Prompt-Hash-Stellar - MAINTAINER OPERATIONAL HEALTH REPORT`);
     console.log(`  Generated At: ${report.timestamp}`);
     console.log(`  Overall Status: [ ${report.status} ]`);
     console.log("==================================================================\n");

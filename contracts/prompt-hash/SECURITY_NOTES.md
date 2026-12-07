@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document audits reentrancy guard coverage across all fund-moving contract entry points in the Prompt Hash Stellar contract. While Soroban's cross-contract call model makes classic EVM-style reentrancy less likely than on Ethereum, non-standard SAC token wrappers can still trigger callbacks during token transfers, creating potential reentrancy risks.
+This document audits reentrancy guard coverage across all fund-moving contract entry points in the contistell-Prompt-Hash-Stellar contract. While Soroban's cross-contract call model makes classic EVM-style reentrancy less likely than on Ethereum, non-standard SAC token wrappers can still trigger callbacks during token transfers, creating potential reentrancy risks.
 
 **Audit Date**: August 2026  
 **Scope**: All functions that call `token::StellarAssetClient::transfer()` or `transfer_from()`  

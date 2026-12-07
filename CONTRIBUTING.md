@@ -1,4 +1,4 @@
-# Contributing & Local Setup — Prompt-Hash-Stellar
+# Contributing & Local Setup — contistell-Prompt-Hash-Stellar
 
 Welcome! Thanks for wanting to contribute. This guide helps you get the repo running locally (frontend + Soroban contracts) quickly and safely.
 
@@ -51,8 +51,8 @@ If any command is missing, follow the relevant official install docs (Node, Rust
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/0xSlink/Prompt-Hash-Stellar.git
-   cd Prompt-Hash-Stellar
+   git clone https://github.com/0xSlink/contistell-Prompt-Hash-Stellar.git
+   cd contistell-Prompt-Hash-Stellar
    ```
 
 2. Install frontend dependencies
@@ -229,4 +229,4 @@ When opening a PR:
 - Open an issue with the `help wanted` label.
 - Join the project discussions or ping maintainers in the issue/PR.
 
-Thanks for contributing — your help makes Prompt-Hash-Stellar better!
+Thanks for contributing — your help makes contistell-Prompt-Hash-Stellar better!

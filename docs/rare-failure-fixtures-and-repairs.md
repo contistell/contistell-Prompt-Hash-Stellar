@@ -1,7 +1,7 @@
 # Rare Failure Modes Fixtures & Manual Repair Paths
 
 ## Overview
-To allow contributors to reproduce, test, and repair rare edge cases without constructing fragile local test data by hand, Prompt Hash Stellar maintains deterministic test fixtures for rare failure modes.
+To allow contributors to reproduce, test, and repair rare edge cases without constructing fragile local test data by hand, contistell-Prompt-Hash-Stellar maintains deterministic test fixtures for rare failure modes.
 
 ## Available Failure Mode Fixtures
 Located in `src/test/fixtures/rareFailureFixtures.ts`:

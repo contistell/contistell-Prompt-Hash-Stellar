@@ -1,6 +1,6 @@
 # Prompt Import Pipeline & Dry-Run Validation Guidance
 
-This document describes the bulk import pipeline specifications, dry-run safety guarantees, idempotency handling, and failure remediation procedures for **Prompt Hash Stellar**.
+This document describes the bulk import pipeline specifications, dry-run safety guarantees, idempotency handling, and failure remediation procedures for **contistell-Prompt-Hash-Stellar**.
 
 ---
 

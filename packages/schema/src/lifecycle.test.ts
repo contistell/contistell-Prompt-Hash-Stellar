@@ -26,7 +26,7 @@ function allowedPairs(): Array<{ from: LifecycleState; to: LifecycleState; roles
 }
 
 /**
- * Legacy record fixture pack (Prompt Hash Stellar).
+ * Legacy record fixture pack (contistell-Prompt-Hash-Stellar).
  *
  * These fixtures are frozen copies of shapes that existed in production
  * before the lifecycle state machine was introduced. They are deliberately
@@ -283,7 +283,7 @@ describe("prompt lifecycle state machine (Issue #786)", () => {
     });
   });
 
-  describe("legacy fixture pack (Prompt Hash Stellar)", () => {
+  describe("legacy fixture pack (contistell-Prompt-Hash-Stellar)", () => {
     it("exposes all four required fixture cases", () => {
       expect(Object.keys(LIFECYCLE_FIXTURES).sort()).toEqual([
         "cleanLegacyRecord",

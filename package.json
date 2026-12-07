@@ -1,5 +1,5 @@
 {
-  "name": "prompt-hash-stellar",
+  "name": "contistell-Prompt-Hash-Stellar",
   "type": "module",
   "version": "0.1.0",
   "private": true,
@@ -10,7 +10,7 @@
   "description": "Soroban-based prompt licensing marketplace with XLM payments and wallet-verified unlocks.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Obiajulu-gif/Prompt-Hash-Stellar"
+    "url": "https://github.com/contistell/contistell-Prompt-Hash-Stellar"
   },
   "scripts": {
     "dev": "node scripts/check-local-setup.mjs --warn-only && vite",

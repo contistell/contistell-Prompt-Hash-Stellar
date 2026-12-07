@@ -2,7 +2,7 @@
  * Core Visibility Rules and Boundary Definitions — Issue #913
  *
  * Single source of truth for public, private, restricted, archived, and deleted
- * visibility boundaries across Prompt Hash Stellar.
+ * visibility boundaries across contistell-Prompt-Hash-Stellar.
  *
  * Guarantees that public APIs, search indexing, suggestions, category aggregations,
  * data exports, permalinks, and relationship traversal (lineage / derivatives)

@@ -1,6 +1,6 @@
 # Observability & Telemetry Guide (#804)
 
-Prompt Hash Stellar emits structured telemetry for latency, failure rates, and business-critical conversion points.
+contistell-Prompt-Hash-Stellar emits structured telemetry for latency, failure rates, and business-critical conversion points.
 
 ## Core Operations Instrumented
 1. `prompt-verification`: Stellar prompt validation & signature checks.

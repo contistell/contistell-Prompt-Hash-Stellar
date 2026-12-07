@@ -249,4 +249,4 @@ In rare cases of critical security issues, breaking changes may be deployed with
 - [Contract Specification](../contracts/prompt-hash/spec-baseline.json)
 - [SDK Documentation](../packages/sdk/)
 - [API Documentation](../server/)
-- [Issue #433](https://github.com/Benalex8797/Prompt-Hash-Stellar/issues/433)
+- [Issue #433](https://github.com/contistell/contistell-Prompt-Hash-Stellar/issues/433)

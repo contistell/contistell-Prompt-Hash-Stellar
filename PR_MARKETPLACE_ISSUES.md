@@ -2,7 +2,7 @@
 
 ## Overview
 
-This pull request implements four high-impact marketplace capabilities for the Prompt-Hash-Stellar platform:
+This pull request implements four high-impact marketplace capabilities for the contistell-Prompt-Hash-Stellar platform:
 
 1. 🛡️ **Core Marketplace Rate Limiting & Admin Observability** (Abuse-Aware Throttling)
 2. 💰 **Payout Ledger & Stellar Settlement Reconciliation** (Append-Only Ledger & Drift Detection)

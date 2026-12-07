@@ -2,7 +2,7 @@
 
 ## Overview
 
-In Prompt Hash Stellar, user-supplied content originates from multiple untrusted sources:
+In contistell-Prompt-Hash-Stellar, user-supplied content originates from multiple untrusted sources:
 - Creator listing descriptions, prompt markdown previews, and update changelogs
 - Creator profile bios, website URLs, and social media handles
 - External URLs for documentation, Stellar transaction explorers, and IPFS metadata

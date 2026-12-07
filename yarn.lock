@@ -13815,9 +13815,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prompt-hash-stellar@workspace:.":
+"contistell-Prompt-Hash-Stellar@workspace:.":
   version: 0.0.0-use.local
-  resolution: "prompt-hash-stellar@workspace:."
+  resolution: "contistell-Prompt-Hash-Stellar@workspace:."
   dependencies:
     "@creit.tech/stellar-wallets-kit": "npm:^2.5.0"
     "@eslint/js": "npm:^10.0.1"

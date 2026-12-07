@@ -1,7 +1,7 @@
 # Third-Party Service Degraded Fallback Behavior
 
 ## Overview
-When third-party dependencies experience degradation or outages, Prompt Hash Stellar transitions into deterministic fallback states rather than failing unpredictably.
+When third-party dependencies experience degradation or outages, contistell-Prompt-Hash-Stellar transitions into deterministic fallback states rather than failing unpredictably.
 
 ## Supported Third-Party Services
 1. **IPFS Storage (`ipfs`)**

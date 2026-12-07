@@ -1,4 +1,4 @@
-# Release Readiness Checklist — Prompt Hash Stellar
+# Release Readiness Checklist — contistell-Prompt-Hash-Stellar
 
 > **Purpose**: Ensure high-risk changes pass consistent readiness criteria before merging to `main` or deploying to production.
 >

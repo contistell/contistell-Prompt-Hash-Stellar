@@ -277,8 +277,8 @@ Prompt recommendations and curated discovery surfaces filter out ineligible cont
 
 **Related issues:**
 
-- [#154](https://github.com/Obiajulu-gif/Prompt-Hash-Stellar/issues/154) — Listing quality checklist before publication
-- [#155](https://github.com/Obiajulu-gif/Prompt-Hash-Stellar/issues/155) — Standardize challenge and unlock API error codes
-- [#157](https://github.com/Obiajulu-gif/Prompt-Hash-Stellar/issues/157) — One-command local setup validation
-- [#159](https://github.com/Obiajulu-gif/Prompt-Hash-Stellar/issues/159) — Buyer and creator journey documentation (this file)
-- [#715](https://github.com/Obiajulu-gif/Prompt-Hash-Stellar/issues/715) — Recommendation logic controls and eligibility filtering
+- [#154](https://github.com/contistell/contistell-Prompt-Hash-Stellar/issues/154) — Listing quality checklist before publication
+- [#155](https://github.com/contistell/contistell-Prompt-Hash-Stellar/issues/155) — Standardize challenge and unlock API error codes
+- [#157](https://github.com/contistell/contistell-Prompt-Hash-Stellar/issues/157) — One-command local setup validation
+- [#159](https://github.com/contistell/contistell-Prompt-Hash-Stellar/issues/159) — Buyer and creator journey documentation (this file)
+- [#715](https://github.com/contistell/contistell-Prompt-Hash-Stellar/issues/715) — Recommendation logic controls and eligibility filtering

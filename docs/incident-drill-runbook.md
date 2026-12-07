@@ -8,7 +8,7 @@
 
 ## Overview
 
-This runbook describes how to run a full incident drill against the Prompt Hash Stellar system.
+This runbook describes how to run a full incident drill against the contistell-Prompt-Hash-Stellar system.
 Each drill step maps to a section of the [INCIDENT_RUNBOOK.md](./INCIDENT_RUNBOOK.md) and is
 backed by an executable check that produces a pass/fail result with evidence.
 

@@ -42,7 +42,7 @@ npx ts-node server/scripts/validateRestoreInvariants.ts --json
 **Expected Healthy Output**:
 ```
 ------------------------------------------------------------------
-  PROMPT HASH STELLAR - DISASTER RECOVERY INVARIANT VALIDATION
+  contistell-Prompt-Hash-Stellar - DISASTER RECOVERY INVARIANT VALIDATION
   Timestamp: 2026-09-27T02:00:00.000Z
   Overall Status: [ PASSED ]
 ------------------------------------------------------------------

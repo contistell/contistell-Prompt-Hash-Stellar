@@ -52,7 +52,7 @@ async function main(): Promise<void> {
     // Human-readable console report
     console.log("==================================================================");
     console.log(
-      `  PROMPT HASH STELLAR - DATA INTEGRITY AUDIT REPORT`,
+      `  contistell-Prompt-Hash-Stellar - DATA INTEGRITY AUDIT REPORT`,
     );
     console.log(`  Generated At: ${new Date().toISOString()}`);
     console.log(`  Total Records Checked: ${report.totalRecordsChecked}`);

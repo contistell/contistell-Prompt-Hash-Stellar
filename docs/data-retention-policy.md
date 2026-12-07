@@ -4,7 +4,7 @@ _Issue #815 — Classification, Archival/Scrubbing Windows, Legal Hold Protectio
 
 ## 1. Overview
 
-Operational data in Prompt Hash Stellar (inbound webhooks, quarantined events, job artifacts, export CSVs, support tickets, and audit trails) must be retained long enough to support audits, incident investigations, and support resolution without unbounded storage growth or indefinite PII accumulation.
+Operational data in contistell-Prompt-Hash-Stellar (inbound webhooks, quarantined events, job artifacts, export CSVs, support tickets, and audit trails) must be retained long enough to support audits, incident investigations, and support resolution without unbounded storage growth or indefinite PII accumulation.
 
 ---
 

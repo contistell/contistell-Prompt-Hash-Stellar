@@ -1,6 +1,6 @@
 # Deployment Guide
 
-This document is the top-level deployment reference for Prompt Hash Stellar.
+This document is the top-level deployment reference for contistell-Prompt-Hash-Stellar.
 It consolidates pointers to per-environment runbooks, configuration requirements,
 and the platform limits that operators must understand before going live.
 

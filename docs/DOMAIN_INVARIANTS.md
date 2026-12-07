@@ -1,7 +1,7 @@
 # Domain Invariants Guide (Issues #832 and #1014)
 
 ## Overview
-This document specifies the 13 core domain invariants enforced across Prompt Hash Stellar to guarantee marketplace integrity, prevent invalid state mutations, and protect user balances and creator rights.
+This document specifies the 13 core domain invariants enforced across contistell-Prompt-Hash-Stellar to guarantee marketplace integrity, prevent invalid state mutations, and protect user balances and creator rights.
 
 ## Core Domain Invariants
 

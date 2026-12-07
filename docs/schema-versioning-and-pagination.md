@@ -1,6 +1,6 @@
 # Schema Versioning and Stable Pagination
 
-This document describes how Prompt Hash Stellar handles schema version metadata on stored records and how cursor-based pagination prevents duplicate or skipped results when lists change concurrently.
+This document describes how contistell-Prompt-Hash-Stellar handles schema version metadata on stored records and how cursor-based pagination prevents duplicate or skipped results when lists change concurrently.
 
 ---
 

@@ -1,4 +1,4 @@
-# Incident Response Runbook — Prompt Hash Stellar
+# Incident Response Runbook — contistell-Prompt-Hash-Stellar
 
 > **Purpose**: Guide operators through diagnosing incidents, disabling risky features, reconciling affected records, and communicating recovery status.
 >
